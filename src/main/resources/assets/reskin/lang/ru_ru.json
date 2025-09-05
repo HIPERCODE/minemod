@@ -31,6 +31,7 @@
   "item.reskin.kriocube": "КриоКуб",
   "item.reskin.selection_wand": "Выделение",
   "itemGroup.reskin": "Re:Skin",
+  "item.reskin.model_projector": "Проектор модели",
   "waggressive.success": "§aЗаставил %d мобов в радиусе %d блоков атаковать игрока %s",
   "waggressive.target_notification": "§cВнимание! %d мобов в радиусе %d блоков теперь атакуют вас!",
   "waggressive.error": "§cПроизошла ошибка при выполнении команды waggressive",
