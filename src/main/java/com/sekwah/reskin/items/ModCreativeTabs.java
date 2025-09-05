@@ -18,6 +18,7 @@ public class ModCreativeTabs {
                                                .displayItems((parameters, output) -> {
                                output.accept(ModItems.KRIO_CUBE.get());
                                output.accept(ModItems.SELECTION_WAND.get());
+                               output.accept(ModItems.MODEL_PROJECTOR.get());
                            })
                     .build()
     );

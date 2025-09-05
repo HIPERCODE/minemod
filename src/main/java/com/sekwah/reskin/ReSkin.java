@@ -59,6 +59,8 @@ public class ReSkin {
 
         com.sekwah.reskin.core.ModEntities.ENTITIES.register(eventBus);
         com.sekwah.reskin.items.ModItems.ITEMS.register(eventBus);
+        com.sekwah.reskin.modelobj.ModBlocks.BLOCKS.register(eventBus);
+        com.sekwah.reskin.modelobj.ModBlockEntities.BLOCK_ENTITIES.register(eventBus);
         com.sekwah.reskin.items.ModCreativeTabs.CREATIVE_TABS.register(eventBus);
 
         ReskinArguments.register(eventBus);

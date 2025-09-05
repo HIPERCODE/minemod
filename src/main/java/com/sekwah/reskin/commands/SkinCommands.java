@@ -8,6 +8,7 @@ public class SkinCommands {
     public static void register(CommandDispatcher<CommandSourceStack> dispatcher) {
         SetSkinCommand.register(dispatcher);
         SetModelCommand.register(dispatcher);
+        ModelObjCommand.register(dispatcher);
         ClearSkinCacheCommand.register(dispatcher);
         ClearSkinCommand.register(dispatcher);
         // Регистрируем команды клонов

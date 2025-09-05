@@ -2,6 +2,8 @@ package com.sekwah.reskin.network;
 
 import com.sekwah.reskin.ReSkin;
 import com.sekwah.reskin.network.protocol.ClientOpenJobGuiPacket;
+import com.sekwah.reskin.network.protocol.S2CModelBytesPacket;
+import com.sekwah.reskin.network.protocol.C2SRequestModelPacket;
 import com.sekwah.reskin.network.protocol.OpenJobGuiPacket;
 import com.sekwah.reskin.network.protocol.UpdateFarmerJobPacket;
 import com.sekwah.reskin.network.protocol.UpdateMinerJobPacket;
@@ -45,6 +47,9 @@ public class PacketHandler {
         INSTANCE.registerMessage(id++, GhostModePacket.class, GhostModePacket::encode, GhostModePacket::new, GhostModePacket::handle);
 
         INSTANCE.registerMessage(id++, ClientClearSkinCache.class, ClientClearSkinCache::encode, ClientClearSkinCache::decode, ClientClearSkinCache.Handler::handle);
+
+        INSTANCE.registerMessage(id++, S2CModelBytesPacket.class, S2CModelBytesPacket::encode, S2CModelBytesPacket::decode, S2CModelBytesPacket::handle);
+        INSTANCE.registerMessage(id++, C2SRequestModelPacket.class, C2SRequestModelPacket::encode, C2SRequestModelPacket::decode, C2SRequestModelPacket::handle);
     }
 
     public static void sendToPlayer(Object obj, ServerPlayer player) {

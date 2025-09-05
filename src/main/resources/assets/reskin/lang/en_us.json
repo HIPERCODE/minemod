@@ -14,6 +14,7 @@
   "item.reskin.kriocube": "KrioCube",
   "item.reskin.selection_wand": "Selection",
   "itemGroup.reskin": "Re:Skin",
+  "item.reskin.model_projector": "Model Projector",
   "waggressive.success": "§aMade %d mobs within %d blocks radius attack player %s",
   "waggressive.target_notification": "§cWarning! %d mobs within %d blocks radius are now attacking you!",
   "waggressive.error": "§cAn error occurred while executing waggressive command",

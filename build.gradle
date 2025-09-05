@@ -177,6 +177,8 @@ dependencies {
 
     implementation fg.deobf("com.sekwah:sekclib-forge:[1.0.0,2)")
     
+    // OBJ parsing for dynamic models
+    implementation 'de.javagl:obj:0.4.0'
     // Добавляем недостающие зависимости
     implementation 'com.mojang:brigadier:1.0.18'
     implementation 'org.lwjgl:lwjgl-glfw:3.3.1'
